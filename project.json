@@ -1,0 +1,17 @@
+{
+  "number": 343,
+  "name": "terraform-storage-analyzer",
+  "title": "Terraform Storage Analyzer",
+  "niche": "reviewable object storage infrastructure",
+  "target_user": "cloud architects",
+  "primary_skill": "Terraform",
+  "secondary_skills": "Analyzer, validation, documentation, privacy-aware sample data",
+  "stack": "devops",
+  "kind": "devops",
+  "workflow": "compare records and explain the largest drivers for reviewable object storage infrastructure.",
+  "input_data": "tabular sample records",
+  "expected_output": "ranked analysis report",
+  "uniqueness": "Domain terraform-storage addresses reviewable object storage infrastructure; workflow analyzer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 35,
+  "workflow_index": 3
+}
